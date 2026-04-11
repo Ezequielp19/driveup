@@ -91,19 +91,19 @@ export default function Home() {
             <span className="text-xl font-bold text-[#1B4265]">DriveUp</span>
           </div>
           <nav className="hidden md:flex gap-8">
-            <a href="#servicios" className="text-sm font-medium hover:text-[#FF9500] transition-colors">
+            <a href="#servicios" className="text-lg font-medium hover:text-[#FF9500] transition-colors">
               Servicios
             </a>
-            <a href="#precios" className="text-sm font-medium hover:text-[#FF9500] transition-colors">
+            <a href="#precios" className="text-lg font-medium hover:text-[#FF9500] transition-colors">
               Precios
             </a>
-            <a href="#contacto" className="text-sm font-medium hover:text-[#FF9500] transition-colors">
+            <a href="#contacto" className="text-lg font-medium hover:text-[#FF9500] transition-colors">
               Contacto
             </a>
           </nav>
           <Button
             asChild
-            className="bg-[#FF9500] hover:bg-[#E68600] text-white font-semibold rounded-full px-6"
+            className="bg-[#FF9500] hover:bg-[#E68600] text-white font-semibold rounded-full px-6 text-lg"
           >
             <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
               WhatsApp
