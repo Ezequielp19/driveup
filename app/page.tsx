@@ -7,7 +7,7 @@ import Image from 'next/image';
 
 export default function Home() {
   const whatsappMessage = encodeURIComponent('Hola! Vengo de la página web de DriveUp y me interesa tomar clases de manejo. Me gustaría recibir más información.');
-  const whatsappLink = `https://wa.me/5491154259589?text=${whatsappMessage}`;
+  const whatsappLink = `https://wa.me/5491126257939?text=${whatsappMessage}`;
 
   const packages = [
     {
@@ -381,7 +381,7 @@ export default function Home() {
                 className="flex items-center gap-2 opacity-90 hover:opacity-100 hover:text-[#FF9500] transition-all"
               >
                 <span className="text-lg">WhatsApp:</span>
-                <span className="font-semibold">+54 9 11 5425-9589</span>
+                <span className="font-semibold">+54 9 11 2625-7939</span>
               </a>
             </div>
             <div>
